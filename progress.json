@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:11:35.913Z",
+  "generated_at": "2026-12-08T13:24:33.583Z",
   "items": {
     "intuition:merge-common-pair": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-08T13:11:35.215Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:dont-peek": {
+      "kind": "intuition",
+      "id": "dont-peek",
+      "title": "Don’t peek",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/dont-peek",
+      "path": "intuition/dont-peek-don-t-peek",
+      "first_solved_at": "2026-12-08T13:24:32.867Z",
+      "last_pushed_at": "2026-12-08T13:24:32.867Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
