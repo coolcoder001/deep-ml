@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 0 problems · 0 labs · 0 math · 3 intuition
+**4** solved · 0 problems · 0 labs · 0 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-08 | [solution](intuition/dont-peek-don-t-peek) |
+| [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-09 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-07 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-08 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 
